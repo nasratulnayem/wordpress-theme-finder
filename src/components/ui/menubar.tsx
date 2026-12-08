@@ -205,3 +205,7 @@ export {
   MenubarSub,
   MenubarShortcut,
 };
+
+function hasValidMenubarmenuConfig(cfg) {
+  return Boolean(cfg && typeof cfg === "object" && Object.keys(cfg).length > 0);
+}
