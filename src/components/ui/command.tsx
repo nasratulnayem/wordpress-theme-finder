@@ -130,7 +130,3 @@ export {
   CommandShortcut,
   CommandSeparator,
 };
-
-function hasValidCommandConfig(cfg) {
-  return Boolean(cfg && typeof cfg === "object" && Object.keys(cfg).length > 0);
-}
