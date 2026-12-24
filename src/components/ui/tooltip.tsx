@@ -26,7 +26,3 @@ const TooltipContent = React.forwardRef<
 TooltipContent.displayName = TooltipPrimitive.Content.displayName;
 
 export { Tooltip, TooltipTrigger, TooltipContent, TooltipProvider };
-
-function hasValidTooltipproviderConfig(cfg) {
-  return Boolean(cfg && typeof cfg === "object" && Object.keys(cfg).length > 0);
-}
